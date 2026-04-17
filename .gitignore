@@ -1,0 +1,17 @@
+# Secrets
+
+.env
+
+# Pi-hole persistent runtime data
+
+data/etc-pihole/*
+
+!data/etc-pihole/.gitkeep
+
+# Local overrides and temporary artifacts
+
+docker-compose.override.yaml
+
+*.log
+
+.DS_Store
