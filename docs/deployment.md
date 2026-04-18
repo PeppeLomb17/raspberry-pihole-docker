@@ -83,7 +83,7 @@ docker exec -it pihole dig @127.0.0.1 doubleclick.net
 Atteso:
 
 - dominio lecito come google.com risolto con IP reale
-- dominio di advertising/tracking come doubleclick.net bloccato con risposta
+- dominio di advertising/tracking come doubleclick.net bloccato con risposta sinkhole tipo 0.0.0.0
 
 ## 5. Principio di rollout prudente
 
@@ -102,4 +102,4 @@ Procedura consigliata:
 - il file .env resta locale e non va committato
 - la directory data/etc-pihole contiene stato runtime e non va committata
 - i log di bootstrap possono contenere warning non bloccanti
-- warning su capability come CAP_SYS_TIME o CAP_SYS_NICE non impediscono il funzionamento]
+- warning su capability come CAP_SYS_TIME o CAP_SYS_NICE non impediscono il funzionamento base del servizio
